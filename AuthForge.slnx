@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AuthForge.AppHost/AuthForge.AppHost.csproj" />
+  <Project Path="AuthForge.ServiceDefaults/AuthForge.ServiceDefaults.csproj" />
+</Solution>
