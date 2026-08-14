@@ -1,4 +1,9 @@
 <Solution>
   <Project Path="AuthForge.AppHost/AuthForge.AppHost.csproj" />
+  <Project Path="AuthForge.IdentityApi/AuthForge.IdentityApi.csproj" />
+  <Project Path="AuthForge.ReactUI/authforge.reactui.esproj">
+    <Build />
+    <Deploy />
+  </Project>
   <Project Path="AuthForge.ServiceDefaults/AuthForge.ServiceDefaults.csproj" />
 </Solution>
